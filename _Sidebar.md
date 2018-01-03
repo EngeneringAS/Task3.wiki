@@ -1,0 +1,2 @@
+* Adding a graphical interface that will allow for a convenient view: will enable receiving GUI input, manipulating (filters / algorithms) on the information, displaying it in a geographic information system.
+* Use threading to build a handy application that does not get stuck.
